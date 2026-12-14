@@ -433,6 +433,7 @@ If the upgrade fails, or validation fails and cannot be fixed quickly:
 2. Power off the appliance VM.
 3. In vCenter, select the snapshot `pre-upgrade-2.15.2-to-2.15.4-<date>` and choose **Revert**.
 4. Power on and confirm the Harbor version is back to 2.15.2 and `agctl status` is healthy.
-5. Open a support case with the logs before retrying.
+   
+6. Open a support case with the logs before retrying.
 
 > Any images pushed to Harbor after the snapshot was taken are lost on revert, so freeze pushes for the duration of the upgrade window.
